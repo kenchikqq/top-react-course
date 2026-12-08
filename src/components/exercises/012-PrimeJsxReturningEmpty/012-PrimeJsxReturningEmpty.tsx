@@ -1,4 +1,9 @@
-function PrimeJsxReturningEmpty() {
-  return <div>012. PrimeJsxReturningEmpty</div>;
+export default function PrimeJsxReturningEmpty() {
+  return (
+    <>
+      <input aria-label="Первое поле" />
+      <input aria-label="Второе поле" />
+      <input aria-label="Третье поле" />
+    </>
+  );
 }
-export default PrimeJsxReturningEmpty;

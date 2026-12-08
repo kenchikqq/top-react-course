@@ -1,4 +1,3 @@
-function PrimeJsxReturningUnclosed() {
-  return <div>011. PrimeJsxReturningUnclosed</div>;
+export default function PrimeJsxReturningUnclosed() {
+  return <input aria-label="Текст" />;
 }
-export default PrimeJsxReturningUnclosed;

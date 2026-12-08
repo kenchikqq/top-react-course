@@ -1,67 +1,88 @@
-import { useCallback, useState } from 'react';
+import { useState } from 'react';
+import { Link, Navigate, useLocation, useNavigate } from 'react-router';
 import { Resizable } from 'react-resizable';
-import Container from '../Container/Container.tsx';
-import LinkToLesson from '../LinkToLesson.tsx';
-import PathsList from '../PathsList.tsx';
-import VerticalLinks from '../VerticalLinks/VerticalLinks.tsx';
-import ResizeHandler from '../ResizeHandler/ResizeHandler.tsx';
+import Container from '../Container/Container';
+import LinkToLesson from '../LinkToLesson';
+import PathsList from '../PathsList';
+import VerticalLinks from '../VerticalLinks/VerticalLinks';
+import ResizeHandler from '../ResizeHandler/ResizeHandler';
+import { lessons } from '../lessons';
 import styles from './PageLayout.module.scss';
-import type { SyntheticEvent } from 'react';
-import type { ResizeCallbackData } from 'react-resizable';
 
-const rootClass = styles['page-layout'];
-const contentWrapperClass = styles['page-layout__content-wrapper'];
-const contentClass = styles['page-layout__content'];
-const headerClass = styles['page-layout__header'];
-const mainClass = styles['page-layout__main'];
-const footerClass = styles['page-layout__footer'];
-
-const leftAsideWrapperClass = styles['page-layout__left-aside-wrapper'];
-const asideClass = styles['page-layout__aside'];
-
-function PageLayout() {
-  const [width, setWidth] = useState(200);
-
-  const handleResize = useCallback(
-    (_: SyntheticEvent, { size }: ResizeCallbackData) => {
-      setWidth(size.width);
-    },
-    [],
-  );
-
+export default function PageLayout() {
+  const [width, setWidth] = useState(312);
+  const { pathname } = useLocation();
+  const navigate = useNavigate();
+  const index = lessons.findIndex((lesson) => lesson.path === pathname);
+  const current = lessons[index];
+  if (!current) return <Navigate to="/prime/jsx/intro" replace />;
+  const previous = lessons[index - 1],
+    next = lessons[index + 1];
   return (
-    <div className={rootClass}>
+    <div className={styles.layout}>
       <Resizable
         axis="x"
         width={width}
         height={0}
+        minConstraints={[220, 0]}
+        maxConstraints={[440, 0]}
         resizeHandles={['e']}
         handle={<ResizeHandler />}
-        onResize={handleResize}
+        onResize={(_, { size }) => setWidth(size.width)}
       >
-        <div
-          className={leftAsideWrapperClass}
-          style={{ flexBasis: width + 'px' }}
-        >
-          <aside className={asideClass}>
-            <VerticalLinks />
-          </aside>
-        </div>
+        <aside className={styles.sidebar} style={{ width }}>
+          <div className={styles.brand}>
+            <img src="./book.svg" width="38" height="38" alt="" />
+            <div>
+              <strong>Тетрадь по React</strong>
+              <small>{lessons.length} задания</small>
+            </div>
+          </div>
+          <VerticalLinks />
+        </aside>
       </Resizable>
-      <div className={contentWrapperClass}>
-        <Container className={contentClass}>
-          <header className={headerClass}>
-            <LinkToLesson />
+      <div className={styles.workspace} key={current.path}>
+        <Container className={styles.page}>
+          <header>
+            <label className={styles.mobile}>
+              Тетрадь по React
+              <select
+                value={pathname}
+                onChange={(event) => navigate(event.target.value)}
+              >
+                {lessons.map((item) => (
+                  <option key={item.number} value={item.path}>
+                    {item.number}. {item.title}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <div className={styles.bar}>
+              <span>{current.chapter}</span>
+              <LinkToLesson />
+            </div>
+            <h1>
+              <span>№ {current.number}</span> {current.title}
+            </h1>
           </header>
-          <main className={mainClass}>
+          <main>
             <PathsList />
-            {/* <div style={{ height: '1000px', background: 'lightyellow' }}></div> */}
           </main>
-          <footer className={footerClass}>Footer</footer>
+          <nav className={styles.steps} aria-label="Переход между уроками">
+            {previous && <Link to={previous.path}>← Назад</Link>}
+            {next && (
+              <Link className={styles.next} to={next.path}>
+                Далее →
+              </Link>
+            )}
+            {!next && (
+              <Link className={styles.next} to="/prime/jsx/intro">
+                В начало ↑
+              </Link>
+            )}
+          </nav>
         </Container>
       </div>
     </div>
   );
 }
-
-export default PageLayout;

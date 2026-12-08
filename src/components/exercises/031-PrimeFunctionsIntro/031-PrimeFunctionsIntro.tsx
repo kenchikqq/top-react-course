@@ -1,4 +1,5 @@
-function PrimeFunctionsIntro() {
-  return <div>031. PrimeFunctionsIntro</div>;
+import { getDigitsSum } from '../getDigitsSum';
+export default function PrimeFunctionsIntro() {
+  const sum = getDigitsSum(123);
+  return <div>Сумма цифр числа 123 равна {sum}</div>;
 }
-export default PrimeFunctionsIntro;

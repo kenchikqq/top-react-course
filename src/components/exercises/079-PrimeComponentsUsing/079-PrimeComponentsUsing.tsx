@@ -1,4 +1,9 @@
-function PrimeComponentsUsing() {
-  return <div>079. PrimeComponentsUsing</div>;
-}
+export const User = () => {
+  return <p>Пользователь</p>;
+};
+
+const PrimeComponentsUsing = () => {
+  return <User />;
+};
+
 export default PrimeComponentsUsing;

@@ -1,4 +1,9 @@
-function PrimeJsxVariablesNuances() {
-  return <div>014. PrimeJsxVariablesNuances</div>;
+export default function PrimeJsxVariablesNuances() {
+  const name = 'user';
+  const age = '30';
+  return (
+    <div>
+      name: {name}, age: {age}
+    </div>
+  );
 }
-export default PrimeJsxVariablesNuances;

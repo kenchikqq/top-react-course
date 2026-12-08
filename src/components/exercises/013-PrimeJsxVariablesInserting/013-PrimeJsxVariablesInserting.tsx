@@ -1,4 +1,10 @@
-function PrimeJsxVariablesInserting() {
-  return <div>013. PrimeJsxVariablesInserting</div>;
+export default function PrimeJsxVariablesInserting() {
+  const str1 = 'text1';
+  const str2 = 'text1';
+  return (
+    <div>
+      <p>{str1}</p>
+      <p>{str2}</p>
+    </div>
+  );
 }
-export default PrimeJsxVariablesInserting;

@@ -1,4 +1,30 @@
-function PrimeComponentsChildArray() {
-  return <div>083. PrimeComponentsChildArray</div>;
+import { users } from '../users';
+export function User({
+  name,
+  surn,
+  age,
+}: {
+  name: string;
+  surn: string;
+  age: number;
+}) {
+  return (
+    <tr>
+      <td>{name}</td>
+      <td>{surn}</td>
+      <td>{age}</td>
+    </tr>
+  );
 }
-export default PrimeComponentsChildArray;
+export default function PrimeComponentsChildArray() {
+  const [first, second, third] = users;
+  return (
+    <table>
+      <tbody>
+        <User {...first} />
+        <User {...second} />
+        <User {...third} />
+      </tbody>
+    </table>
+  );
+}

@@ -1,52 +1,90 @@
-.page-layout {
-  flex-grow: 1;
+.layout {
   display: flex;
-  align-items: stretch;
-  max-height: 100vh;
-  overflow: hidden;
-
-  &__content-wrapper {
-    flex-grow: 1;
-    min-height: 100%;
-    overflow: auto;
+  height: 100dvh;
+}
+.sidebar {
+  max-width: 42vw;
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  background: #fff;
+  border-right: 1px solid var(--line);
+}
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 24px 20px 20px;
+  font-size: 18px;
+}
+.brand small {
+  display: block;
+  font-size: 13px;
+  color: #63756f;
+}
+.workspace {
+  overflow: auto;
+  flex: 1;
+  min-width: 0;
+}
+.page {
+  max-width: 970px;
+  min-width: 0;
+  padding: clamp(22px, 5vw, 68px);
+}
+.bar,
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+}
+.bar span {
+  font-weight: 600;
+  color: #60736e;
+}
+.steps {
+  margin-top: 24px;
+}
+.steps a {
+  padding: 9px 16px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: white;
+  font-weight: 600;
+}
+.steps a.next {
+  margin-left: auto;
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+.steps a:hover {
+  filter: brightness(0.93);
+  text-decoration: none;
+}
+.mobile {
+  display: none;
+}
+@media (max-width: 760px) {
+  .sidebar {
+    display: none;
   }
-
-  &__content {
-    display: flex;
-    flex-direction: column;
-    min-height: inherit;
+  .mobile {
+    display: block;
+    font-weight: 700;
+    font-size: 18px;
+    margin: 0 0 24px;
   }
-
-  &__header {
+  .mobile select {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    font-size: 15px;
+    font-weight: 400;
   }
-
-  &__main {
-    flex-grow: 1;
-    margin-top: 12px;
-  }
-
-  &__footer {
-    margin-top: 12px;
-  }
-
-  &__left-aside-wrapper,
-  &__right-aside-wrapper {
-    flex-shrink: 0;
-    flex-basis: 120px;
-    min-width: 0;
-    max-height: inherit;
-  }
-
-  &__left-aside-wrapper {
-    margin-right: 12px;
-  }
-
-  &__right-aside-wrapper {
-    margin-left: 12px;
-  }
-
-  &__aside {
-    overflow: auto;
-    max-height: inherit;
+  .page {
+    padding: 18px;
   }
 }
