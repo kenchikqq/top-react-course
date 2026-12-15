@@ -37,7 +37,7 @@ export default function PageLayout() {
             <img src="./book.svg" width="38" height="38" alt="" />
             <div>
               <strong>Тетрадь по React</strong>
-              <small>Заданий: {lessons.length}</small>
+              <small>Уроков: {lessons.length}</small>
             </div>
           </div>
           <VerticalLinks />

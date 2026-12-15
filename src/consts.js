@@ -110,8 +110,8 @@ const paths = [
   { path: '/prime/styling/css-modules-finish', title: 'Продолжение изучения стилизации с CSS modules React', chapter: 'Стилизация', number: 108, },
   { path: '/prime/styling/css-modules-composes-styles', title: 'Команда composes для классов в CSS modules в React', chapter: 'Стилизация', number: 109, },
   { path: '/prime/styling/css-modules-composes-files', title: 'Команда composes для файлов в CSS modules в React', chapter: 'Стилизация', number: 110, },
-  // { path: '/project/checklist', title: 'Проект Чеклист в React', chapter: 'Проекты', number: 111 },
-  // { path: '/project/notepad', title: 'Проект Блокнот в React', chapter: 'Проекты', number: 112 },
+  { path: '/prime/project/checklist', title: 'Проект Чеклист в React', chapter: 'Проекты', number: 111 },
+  { path: '/prime/project/notepad', title: 'Проект Блокнот в React', chapter: 'Проекты', number: 112 },
   // { path: '/supreme/hooks/intro/', title: 'Введение', chapter: 'Хуки', number: 201, },
   // { path: '/supreme/hooks/hook-types/', title: 'Типы хуков', chapter: 'Хуки', number: 202, },
   // { path: '/supreme/hooks/effects/', title: 'Эффекты', chapter: 'Хуки', number: 203, },
@@ -129,7 +129,7 @@ const paths = [
   { path: '/supreme/hooks/api-memo/', title: 'API memo для производительности', chapter: 'Хуки', number: 215, },
   { path: '/supreme/hooks/use-callback/', title: 'Хук производительности useCallback', chapter: 'Хуки', number: 216, },
   { path: '/supreme/hooks/use-transition/', title: 'Хук производительности useTransition', chapter: 'Хуки', number: 217, },
-  // { path: '/supreme/hooks/use-deffered-value/', title: 'Хук производительности useDeferredValue  ', chapter: 'Хуки', number: 218, },
+  { path: '/supreme/hooks/use-deffered-value/', title: 'Хук производительности useDeferredValue', chapter: 'Хуки', number: 218, },
 ];
 
 const pathToPascalCase = (path) => {

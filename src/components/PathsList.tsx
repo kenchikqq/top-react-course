@@ -92,6 +92,8 @@ import PrimeStylingCssModulesStart from './exercises/107-PrimeStylingCssModulesS
 import PrimeStylingCssModulesFinish from './exercises/108-PrimeStylingCssModulesFinish/108-PrimeStylingCssModulesFinish';
 import PrimeStylingCssModulesComposesStyles from './exercises/109-PrimeStylingCssModulesComposesStyles/109-PrimeStylingCssModulesComposesStyles';
 import PrimeStylingCssModulesComposesFiles from './exercises/110-PrimeStylingCssModulesComposesFiles/110-PrimeStylingCssModulesComposesFiles';
+import PrimeProjectChecklist from './exercises/111-PrimeProjectChecklist/111-PrimeProjectChecklist';
+import PrimeProjectNotepad from './exercises/112-PrimeProjectNotepad/112-PrimeProjectNotepad';
 import SupremeHooksUseEffectIntro from './exercises/204-SupremeHooksUseEffectIntro/204-SupremeHooksUseEffectIntro';
 import SupremeHooksUseEffectDependencies from './exercises/205-SupremeHooksUseEffectDependencies/205-SupremeHooksUseEffectDependencies';
 import SupremeHooksUseEffectGlobalHandlers from './exercises/206-SupremeHooksUseEffectGlobalHandlers/206-SupremeHooksUseEffectGlobalHandlers';
@@ -105,6 +107,7 @@ import SupremeHooksUseMemo from './exercises/214-SupremeHooksUseMemo/214-Supreme
 import SupremeHooksApiMemo from './exercises/215-SupremeHooksApiMemo/215-SupremeHooksApiMemo';
 import SupremeHooksUseCallback from './exercises/216-SupremeHooksUseCallback/216-SupremeHooksUseCallback';
 import SupremeHooksUseTransition from './exercises/217-SupremeHooksUseTransition/217-SupremeHooksUseTransition';
+import SupremeHooksUseDeferredValue from './exercises/218-SupremeHooksUseDeferredValue/218-SupremeHooksUseDeferredValue';
 
 function PathsList() {
   return (
@@ -201,6 +204,8 @@ function PathsList() {
       <Route path={'/prime/styling/css-modules-finish'} element={<PrimeStylingCssModulesFinish />} />
       <Route path={'/prime/styling/css-modules-composes-styles'} element={<PrimeStylingCssModulesComposesStyles />} />
       <Route path={'/prime/styling/css-modules-composes-files'} element={<PrimeStylingCssModulesComposesFiles />} />
+      <Route path={'/prime/project/checklist'} element={<PrimeProjectChecklist />} />
+      <Route path={'/prime/project/notepad'} element={<PrimeProjectNotepad />} />
       <Route path={'/supreme/hooks/use-effect/intro/'} element={<SupremeHooksUseEffectIntro />} />
       <Route path={'/supreme/hooks/use-effect/dependencies/'} element={<SupremeHooksUseEffectDependencies />} />
       <Route path={'/supreme/hooks/use-effect/global-handlers/'} element={<SupremeHooksUseEffectGlobalHandlers />} />
@@ -214,6 +219,7 @@ function PathsList() {
       <Route path={'/supreme/hooks/api-memo/'} element={<SupremeHooksApiMemo />} />
       <Route path={'/supreme/hooks/use-callback/'} element={<SupremeHooksUseCallback />} />
       <Route path={'/supreme/hooks/use-transition/'} element={<SupremeHooksUseTransition />} />
+      <Route path={'/supreme/hooks/use-deffered-value/'} element={<SupremeHooksUseDeferredValue />} />
     </Routes>
   );
 }

@@ -1,7 +1,11 @@
 import { paths } from '../consts';
 
 export const lessons = paths
-  .filter(({ number }) => number <= 96 || (number >= 201 && number <= 213))
+  .filter(
+    ({ path }) =>
+      (path.startsWith('/prime/') && !path.startsWith('/prime/styling/')) ||
+      path.startsWith('/supreme/hooks/'),
+  )
   .map((lesson) =>
     lesson.number < 201
       ? lesson

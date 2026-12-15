@@ -1,0 +1,66 @@
+.checklist {
+  form,
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  form {
+    width: 100%;
+  }
+  form input {
+    flex: 1 1 160px;
+    min-width: 0;
+  }
+  input,
+  button,
+  label {
+    margin: 0;
+  }
+  input[type='checkbox'] {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  li {
+    border-top: 1px solid var(--line);
+    padding: 14px 0;
+    margin: 0;
+  }
+  label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1 1 170px;
+    min-width: 0;
+    cursor: pointer;
+  }
+  s,
+  p {
+    color: #576963;
+  }
+  .remove {
+    color: #98332e;
+    background: #fff2ef;
+  }
+  .remove:hover {
+    background: #ffe0db;
+  }
+}
+
+@media (max-width: 520px) {
+  .checklist {
+    li label,
+    li form input {
+      flex-basis: 100%;
+    }
+    li {
+      justify-content: flex-end;
+    }
+  }
+}
