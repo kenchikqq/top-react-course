@@ -74,6 +74,9 @@ import PrimeComponentsChangingParentState from './exercises/087-PrimeComponentsC
 import PrimeComponentsEditingParentState from './exercises/088-PrimeComponentsEditingParentState/088-PrimeComponentsEditingParentState';
 import PrimeComponentsEditingGrandparentState from './exercises/089-PrimeComponentsEditingGrandparentState/089-PrimeComponentsEditingGrandparentState';
 import PrimeComponentsModesViaStates from './exercises/090-PrimeComponentsModesViaStates/090-PrimeComponentsModesViaStates';
+import PrimeConceptsData from './exercises/092-PrimeConceptsData/092-PrimeConceptsData';
+import PrimeConceptsComponentsTypes from './exercises/093-PrimeConceptsComponentsTypes/093-PrimeConceptsComponentsTypes';
+import PrimeConceptsDataFlow from './exercises/094-PrimeConceptsDataFlow/094-PrimeConceptsDataFlow';
 import PrimeConceptsLiftingStateUp from './exercises/095-PrimeConceptsLiftingStateUp/095-PrimeConceptsLiftingStateUp';
 import PrimeConceptsTruthOneSource from './exercises/096-PrimeConceptsTruthOneSource/096-PrimeConceptsTruthOneSource';
 import PrimeStylingGlobalCss from './exercises/098-PrimeStylingGlobalCss/098-PrimeStylingGlobalCss';
@@ -179,6 +182,9 @@ function PathsList() {
       <Route path={'/prime/components/editing-parent-state'} element={<PrimeComponentsEditingParentState />} />
       <Route path={'/prime/components/editing-grandparent-state'} element={<PrimeComponentsEditingGrandparentState />} />
       <Route path={'/prime/components/modes-via-states'} element={<PrimeComponentsModesViaStates />} />
+      <Route path={'/prime/concepts/data'} element={<PrimeConceptsData />} />
+      <Route path={'/prime/concepts/components-types'} element={<PrimeConceptsComponentsTypes />} />
+      <Route path={'/prime/concepts/data-flow'} element={<PrimeConceptsDataFlow />} />
       <Route path={'/prime/concepts/lifting-state-up'} element={<PrimeConceptsLiftingStateUp />} />
       <Route path={'/prime/concepts/truth-one-source'} element={<PrimeConceptsTruthOneSource />} />
       <Route path={'/prime/styling/global-css'} element={<PrimeStylingGlobalCss />} />

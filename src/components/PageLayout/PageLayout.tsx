@@ -13,7 +13,9 @@ export default function PageLayout() {
   const [width, setWidth] = useState(312);
   const { pathname } = useLocation();
   const navigate = useNavigate();
-  const index = lessons.findIndex((lesson) => lesson.path === pathname);
+  const index = lessons.findIndex(
+    (lesson) => lesson.path === pathname.replace(/\/$/, ''),
+  );
   const current = lessons[index];
   if (!current) return <Navigate to="/prime/jsx/intro" replace />;
   const previous = lessons[index - 1],
@@ -35,7 +37,7 @@ export default function PageLayout() {
             <img src="./book.svg" width="38" height="38" alt="" />
             <div>
               <strong>Тетрадь по React</strong>
-              <small>{lessons.length} задания</small>
+              <small>Заданий: {lessons.length}</small>
             </div>
           </div>
           <VerticalLinks />

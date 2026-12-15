@@ -4,7 +4,9 @@ export default function LinkToLesson() {
   return (
     <a
       href={
-        'https://code.mu/ru/javascript/framework/react/book' + pathname + '/'
+        'https://code.mu/ru/javascript/framework/react/book' +
+        pathname.replace(/\/$/, '') +
+        '/'
       }
       target="_blank"
       rel="noreferrer"
