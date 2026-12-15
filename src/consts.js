@@ -122,7 +122,7 @@ const paths = [
   { path: '/supreme/hooks/context/', title: 'Контекст', chapter: 'Хуки', number: 208, },
   { path: '/supreme/hooks/use-context/', title: 'Хук контекста useContext', chapter: 'Хуки', number: 209, },
   { path: '/supreme/hooks/context-update/', title: 'Обновление контекста', chapter: 'Хуки', number: 210, },
-  // { path: '/supreme/hooks/refs/', title: 'Рефы', chapter: 'Хуки', number: 211, },
+  { path: '/supreme/hooks/refs/', title: 'Рефы', chapter: 'Хуки', number: 211, },
   { path: '/supreme/hooks/use-ref/', title: 'Хук рефа useRef', chapter: 'Хуки', number: 212, },
   { path: '/supreme/hooks/use-ref-dom/', title: 'Хук useRef для DOM', chapter: 'Хуки', number: 213, },
   { path: '/supreme/hooks/use-memo/', title: 'Хук производительности useMemo', chapter: 'Хуки', number: 214, },

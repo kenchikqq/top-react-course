@@ -98,6 +98,7 @@ import SupremeHooksUseEffectGlobalHandlers from './exercises/206-SupremeHooksUse
 import SupremeHooksContext from './exercises/208-SupremeHooksContext/208-SupremeHooksContext';
 import SupremeHooksUseContext from './exercises/209-SupremeHooksUseContext/209-SupremeHooksUseContext';
 import SupremeHooksContextUpdate from './exercises/210-SupremeHooksContextUpdate/210-SupremeHooksContextUpdate';
+import SupremeHooksRefs from './exercises/211-SupremeHooksRefs/211-SupremeHooksRefs';
 import SupremeHooksUseRef from './exercises/212-SupremeHooksUseRef/212-SupremeHooksUseRef';
 import SupremeHooksUseRefDom from './exercises/213-SupremeHooksUseRefDom/213-SupremeHooksUseRefDom';
 import SupremeHooksUseMemo from './exercises/214-SupremeHooksUseMemo/214-SupremeHooksUseMemo';
@@ -206,6 +207,7 @@ function PathsList() {
       <Route path={'/supreme/hooks/context/'} element={<SupremeHooksContext />} />
       <Route path={'/supreme/hooks/use-context/'} element={<SupremeHooksUseContext />} />
       <Route path={'/supreme/hooks/context-update/'} element={<SupremeHooksContextUpdate />} />
+      <Route path={'/supreme/hooks/refs/'} element={<SupremeHooksRefs />} />
       <Route path={'/supreme/hooks/use-ref/'} element={<SupremeHooksUseRef />} />
       <Route path={'/supreme/hooks/use-ref-dom/'} element={<SupremeHooksUseRefDom />} />
       <Route path={'/supreme/hooks/use-memo/'} element={<SupremeHooksUseMemo />} />

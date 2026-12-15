@@ -1,7 +1,7 @@
 import { paths } from '../consts';
 
 export const lessons = paths
-  .filter(({ number }) => number <= 96 || (number >= 201 && number <= 210))
+  .filter(({ number }) => number <= 96 || (number >= 201 && number <= 213))
   .map((lesson) =>
     lesson.number < 201
       ? lesson
