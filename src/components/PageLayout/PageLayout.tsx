@@ -53,7 +53,8 @@ export default function PageLayout() {
                 onChange={(event) => navigate(event.target.value)}
               >
                 {lessons.map((item) => (
-                  <option key={item.number} value={item.path}>
+                  <option key={item.path} value={item.path}>
+                    {item.path.startsWith('/supreme/') && 'Хуки · '}
                     {item.number}. {item.title}
                   </option>
                 ))}

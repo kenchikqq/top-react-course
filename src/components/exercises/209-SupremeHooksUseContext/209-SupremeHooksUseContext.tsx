@@ -1,4 +1,10 @@
-function SupremeHooksUseContext() {
-  return <div>209. SupremeHooksUseContext</div>;
+import { MyContext } from '../208-SupremeHooksContext/MyContext.js';
+import Parent from './Parent';
+
+export default function App() {
+  return (
+    <MyContext.Provider value={42}>
+      <Parent />
+    </MyContext.Provider>
+  );
 }
-export default SupremeHooksUseContext;
